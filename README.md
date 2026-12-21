@@ -54,7 +54,7 @@ Important: The HC-SR04 ECHO signal is typically 5V. Use a voltage divider to red
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Raspberry-Pi-Ultrasonic-OLED.git
+git clone https://github.com/eliasmedj/Raspberry-Pi-Ultrasonic-OLED.git
 cd Raspberry-Pi-Ultrasonic-OLED
 ```
 
